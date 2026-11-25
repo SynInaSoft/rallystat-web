@@ -17,8 +17,9 @@ jobs:
           CRON_SECRET: ${{ secrets.CRON_SECRET }}
         run: |
           set -eu
+          s=$(printf '%s' "$CRON_SECRET" | tr -d '\r\n\t ')
           code=$(curl -sS -o /tmp/r.json -w '%{http_code}' -X POST \
-            -H "x-cron-secret: ${CRON_SECRET}" \
+            -H "x-cron-secret: ${s}" \
             https://apbtwoxoeumwuszlysug.supabase.co/functions/v1/cloud-daily) || { echo "call: failed"; exit 1; }
           if [ "$code" != "200" ]; then echo "call: http $code"; exit 1; fi
           backup=$(jq -r '.backup' /tmp/r.json)
