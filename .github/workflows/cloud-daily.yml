@@ -17,7 +17,7 @@ jobs:
           CRON_SECRET: ${{ secrets.CRON_SECRET }}
         run: |
           set -eu
-          s=$(printf '%s' "$CRON_SECRET" | tr -d '\r\n\t ')
+          s=$(printf '%s' "$CRON_SECRET" | tr -cd '0-9a-f')   # 값은 16진수 64자, 붙어 들어간 BOM·줄바꿈 제거
           code=$(curl -sS -o /tmp/r.json -w '%{http_code}' -X POST \
             -H "x-cron-secret: ${s}" \
             https://apbtwoxoeumwuszlysug.supabase.co/functions/v1/cloud-daily) || { echo "call: failed"; exit 1; }
