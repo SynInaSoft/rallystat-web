@@ -1,0 +1,29 @@
+# Rally 클라우드 하루 1번: 정리·백업·무료 한도 알림(Supabase Edge Function cloud-daily 호출).
+# 공개 저장소라 응답 내용(숫자)은 기록에 남기지 않고 성공·실패만 남긴다.
+# 실패 = 호출 실패, 백업 실패, 또는 전환 기준(구독자 15명·DB 350MB)을 넘음 → GitHub가 실패 메일을 보낸다.
+name: cloud-daily
+on:
+  schedule:
+    - cron: '17 18 * * *'   # 매일 03:17 KST
+  workflow_dispatch: {}
+permissions: {}
+jobs:
+  call:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: call cloud-daily
+        env:
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+        run: |
+          set -eu
+          code=$(curl -sS -o /tmp/r.json -w '%{http_code}' -X POST \
+            -H "x-cron-secret: ${CRON_SECRET}" \
+            https://apbtwoxoeumwuszlysug.supabase.co/functions/v1/cloud-daily) || { echo "call: failed"; exit 1; }
+          if [ "$code" != "200" ]; then echo "call: http $code"; exit 1; fi
+          backup=$(jq -r '.backup' /tmp/r.json)
+          alert=$(jq -r '.alert' /tmp/r.json)
+          rm -f /tmp/r.json
+          if [ "$backup" != "ok" ]; then echo "backup: failed"; exit 1; fi
+          if [ "$alert" = "true" ]; then echo "alert: free-tier threshold reached"; exit 1; fi
+          echo "ok"
