@@ -17,13 +17,13 @@
 <body>
 
 <h1>RallyStat — Privacy Policy</h1>
-<p class="muted">Effective date: 2026-10-25 (previous version: 2026-10-03) · Developer: SynIna Soft</p>
+<p class="muted">Effective date: 2026-12-03 (previous version: 2026-10-25) · Developer: SynIna Soft</p>
 
 <h2>The short version</h2>
-<p><strong>RallyStat stores your data on your device.</strong> Everything you record — teams, players, matches, statistics — lives in a local database. There are no accounts, no ads, and no cross-app tracking. Your names, rosters and match data stay on your device, except in two <em>optional</em> sharing features (live broadcast and co-recording): while you have them switched on, scoreboard data for that match is sent to our server so others can view or help record, and it is deleted when you switch sharing off. To keep the app working and improve it, the app also sends <strong>anonymous usage statistics and crash reports</strong> that never contain your names or match data (see below).</p>
+<p><strong>RallyStat stores your data on your device.</strong> Everything you record (teams, players, matches, statistics) lives in a local database. There is no account unless you sign in to Rally Cloud, and there are no ads or cross-app tracking. Your names, rosters and match data stay on your device, except in two <em>optional</em> sharing features (live broadcast and co-recording): while you have them switched on, scoreboard data for that match is sent to our server so others can view or help record, and it is deleted when you switch sharing off. If you sign in to Rally Cloud and turn on sync, your records are stored on our server so they stay the same on your devices (see Rally Cloud below). To keep the app working and improve it, the app also sends <strong>anonymous usage statistics and crash reports</strong> that never contain your names or match data (see below).</p>
 
 <h2>Data stored on your device</h2>
-<p>Match records, team rosters, player names and numbers, and app settings are saved in a local database on your device. This data does not leave your device unless you explicitly export it (CSV, PDF, or backup file), share it yourself, or enable the optional sharing features described below. Your device's standard backup (e.g. iCloud backup or Google backup) may include the app's data, under Apple's or Google's terms.</p>
+<p>Match records, team rosters, player names and numbers, and app settings are saved in a local database on your device. This data does not leave your device unless you explicitly export it (CSV, PDF, or backup file), share it yourself, or enable the optional sharing or Rally Cloud features described below. Your device's standard backup (e.g. iCloud backup or Google backup) may include the app's data, under Apple's or Google's terms.</p>
 
 <h2>Optional online features: live broadcast &amp; co-recording</h2>
 <p>If you turn on <strong>live broadcast</strong> or <strong>co-recording</strong> for a match, the app transmits that match's scoreboard data to our server (hosted on Supabase, servers in Seoul, South Korea) so that people with the share code can watch the live scoreboard or help record: team names, scores and set results, statistics, player display labels, and — for co-recording — the helper's self-chosen recorder nickname.</p>
@@ -49,32 +49,45 @@
 
 <h2>Data we do NOT collect</h2>
 <ul>
-  <li>No account, email, or sign-up of any kind</li>
+  <li>No account or email unless you sign in to Rally Cloud</li>
   <li>No advertising, advertising identifiers, or cross-app tracking</li>
   <li>No location (precise or approximate), contacts, camera, or photo access</li>
   <li>No names, rosters, scores, or match records in analytics or crash reports</li>
 </ul>
 
+<h2>Rally Cloud (optional sign-in and sync between devices)</h2>
+<p>If you sign in with Apple or Google and subscribe to Rally Cloud, your teams, players, matches, training sessions and Code Practice records stay the same on up to 3 devices for each app. App settings and stat-item settings are not synced. Each device keeps its own.</p>
+<ul>
+  <li><strong>Stored when you sign in:</strong> a random account ID, your sign-in method and your email address (if you use Apple's Hide My Email, we only see the relay address). For each device you register we store a random device ID, the model name and the time it last connected. We never receive your password.</li>
+  <li><strong>Stored when sync is on:</strong> the content of the records listed above. That includes player names and numbers, match events and statistics, training attendance, player reflections and coach notes, and Code Practice student names and results. If you choose "Upload jersey numbers only (no names)", player and Code Practice student names are not sent and names already on the server are removed.</li>
+  <li><strong>Where it is stored:</strong> our server runs on Supabase, in its Seoul (South Korea) region. Data is encrypted in transit. Sign-in is handled by Apple or Google.</li>
+  <li><strong>Subscription:</strong> when you sign in, the app gives RevenueCat your account ID so the subscription follows your account. Rally Cloud is one subscription shared with our other app, RallyBoard. If you sign in to both apps with the same account, a subscription bought in either app works in both. Each app's synced data is stored separately.</li>
+  <li><strong>How long we keep it:</strong> a device that has not connected for 60 days is removed from your device list (your records stay). When two devices edit the same record, the version that was replaced is kept for 30 days and then deleted. 180 days after your subscription ends, the content of your synced records is deleted. A small marker for each deleted record (its random ID and the time) stays until you delete your account, so an old device cannot bring the record back.</li>
+  <li><strong>Deleting your account:</strong> in the app, go to Settings, Account &amp; sync, Account, Delete account. Your account and its synced data are deleted right away, for RallyStat and RallyBoard. You can keep the records on your device. Deleting the account does not cancel the subscription. Cancel it in the App Store or Google Play. See also our <a href="delete-account.html">account deletion page</a>.</li>
+</ul>
+<p>If you don't sign in, no account is created and nothing in this section is sent.</p>
+
 <h2>In-app purchases</h2>
-<p>If you purchase RallyStat Pro, the payment is processed entirely by Apple (App Store) or Google (Google Play). To validate and restore your purchase, the app uses RevenueCat, a purchase-management service. RevenueCat receives an anonymous, randomly generated identifier and your purchase status — never your name, email, or match data. See <a href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a>.</p>
+<p>If you purchase RallyStat Pro, the payment is processed entirely by Apple (App Store) or Google (Google Play). To validate and restore your purchase, the app uses RevenueCat, a purchase-management service. RevenueCat receives a randomly generated identifier (your Rally Cloud account ID if you sign in) and your purchase status, never your name, email, or match data. Rally Cloud subscriptions are handled the same way. See <a href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a>.</p>
 
 <h2>Service providers, international transfer and retention</h2>
 <p>To work and to improve, the app sends the data below to these services. It is sent over an encrypted connection (HTTPS) from time to time while you use the app.</p>
 <ul>
-  <li><strong>PostHog Inc.</strong> (United States) — usage statistics: a random install identifier, screen and feature usage events, device type, operating system and app version, and the device's language and region settings (for example, en, US). Kept for 1 year, then deleted.</li>
-  <li><strong>Functional Software Inc. (Sentry)</strong> (United States) — crash and error reports: error details and code location, device type, operating system and app version, plus a sample (about 10%) of performance timings such as how long app start-up and screens take. Automatically deleted after 30 days.</li>
-  <li><strong>RevenueCat Inc.</strong> (United States) — purchase validation and restore: a random identifier and your purchase status. Kept until you ask us to delete it.</li>
-  <li><strong>Expo (650 Industries, Inc.)</strong> (United States) — checking for app updates: a random per-install identifier (EAS client ID), app version and platform (iOS or Android).</li>
-  <li><strong>Supabase</strong> (servers in Seoul, South Korea) — only while live broadcast or co-recording is switched on: that match's scoreboard data described above. Deleted immediately when you switch sharing off or delete the match.</li>
+  <li><strong>PostHog Inc.</strong> (United States), usage statistics: a random install identifier, screen and feature usage events, device type, operating system and app version, and the device's language and region settings (for example, en, US). Kept for 1 year, then deleted.</li>
+  <li><strong>Functional Software Inc. (Sentry)</strong> (United States), crash and error reports: error details and code location, device type, operating system and app version, plus a sample (about 10%) of performance timings such as how long app start-up and screens take. Automatically deleted after 30 days.</li>
+  <li><strong>RevenueCat Inc.</strong> (United States), purchase validation and restore: a random identifier (your Rally Cloud account ID if you sign in) and your purchase status. Kept until you ask us to delete it.</li>
+  <li><strong>Expo (650 Industries, Inc.)</strong> (United States), checking for app updates: a random per-install identifier (EAS client ID), app version and platform (iOS or Android).</li>
+  <li><strong>Supabase</strong> (servers in Seoul, South Korea), while live broadcast or co-recording is switched on: that match's scoreboard data described above, deleted immediately when you switch sharing off or delete the match. If you sign in to Rally Cloud: your account, device list and synced records, kept as described in the Rally Cloud section.</li>
+  <li><strong>Apple and Google</strong>, only if you sign in to Rally Cloud with them: sign-in.</li>
 </ul>
 <p>Your device's IP address is processed by these services while communicating, but it is not stored with usage statistics or crash reports, and no location (precise or approximate) is collected. Transfers to the United States rely on the safeguards offered by those providers (for example, the EU Standard Contractual Clauses).</p>
 <p>How to refuse: uninstalling the app stops all sending. To have data that was already sent deleted, email <strong>syninasoft@gmail.com</strong>.</p>
 
 <h2>Children's privacy</h2>
-<p>RallyStat is a tool for coaches and players and does not knowingly collect any personal information from anyone, including children. Player names entered by a coach stay on the coach's device unless the coach turns on the optional sharing features above — in which case player display labels default to jersey numbers only, and the shared data is deleted as soon as sharing is turned off.</p>
+<p>RallyStat is a tool for coaches and players and does not knowingly collect any personal information from anyone, including children. Player names entered by a coach stay on the coach's device unless the coach turns on live broadcast, co-recording or Rally Cloud sync. For live broadcast and co-recording, player display labels default to jersey numbers only and the shared data is deleted as soon as sharing is turned off. Rally Cloud sync also offers a numbers-only option for player names.</p>
 
 <h2>Your choices and deletion</h2>
-<p>You can delete all of your recorded data at any time by deleting matches in the app, using Settings → Reset data, or uninstalling the app. Shared scoreboard data is deleted when you turn sharing off. To ask us to delete usage statistics or crash reports associated with your device, email us; because we do not know who you are, please tell us roughly when and on what device you used the app.</p>
+<p>You can delete all of your recorded data at any time by deleting matches in the app, using Settings → Reset data, or uninstalling the app. Shared scoreboard data is deleted when you turn sharing off. To ask us to delete usage statistics or crash reports associated with your device, email us; because we do not know who you are, please tell us roughly when and on what device you used the app. To delete a Rally Cloud account and its synced data, see Rally Cloud above or our <a href="delete-account.html">account deletion page</a>.</p>
 
 <h2>Changes</h2>
 <p>If this policy changes, the updated version will be posted at this URL with a new effective date.</p>
@@ -85,13 +98,13 @@
 <div class="lang-divider"></div>
 
 <h1>RallyStat — 개인정보처리방침</h1>
-<p class="muted">시행일: 2026-10-25 (이전 판: 2026-10-03) · 개발사: SynIna Soft</p>
+<p class="muted">시행일: 2026-12-03 (이전 판: 2026-10-25) · 개발사: SynIna Soft</p>
 
 <h2>요약</h2>
-<p><strong>RallyStat의 데이터는 사용자의 기기에 저장됩니다.</strong> 기록하는 모든 것(팀, 선수, 경기, 통계)은 기기 내 로컬 데이터베이스에 보관되며, 계정·광고·앱 간 추적이 없습니다. 이름·명단·경기 데이터가 기기 밖으로 나가는 경우는 <em>선택 기능</em>인 라이브 중계와 공동 기록뿐으로, 켜 둔 동안에만 해당 경기의 점수판 데이터가 서버로 전송되고 끄면 즉시 삭제됩니다. 이와 별도로 앱의 안정성과 개선을 위해 이름이나 경기 데이터를 담지 않은 <strong>익명 사용 통계와 오류 보고</strong>를 보냅니다(아래 참조).</p>
+<p><strong>RallyStat의 데이터는 사용자의 기기에 저장됩니다.</strong> 기록하는 모든 것(팀, 선수, 경기, 통계)은 기기 내 로컬 데이터베이스에 보관되며, Rally 클라우드에 로그인하지 않으면 계정이 없고, 광고·앱 간 추적도 없습니다. 이름·명단·경기 데이터가 기기 밖으로 나가는 경우는 <em>선택 기능</em>인 라이브 중계와 공동 기록뿐으로, 켜 둔 동안에만 해당 경기의 점수판 데이터가 서버로 전송되고 끄면 즉시 삭제됩니다. Rally 클라우드에 로그인해 동기화를 켜면 기기끼리 기록을 맞추기 위해 기록이 서버에 저장됩니다(아래 Rally 클라우드 참조). 이와 별도로 앱의 안정성과 개선을 위해 이름이나 경기 데이터를 담지 않은 <strong>익명 사용 통계와 오류 보고</strong>를 보냅니다(아래 참조).</p>
 
 <h2>기기에 저장되는 데이터</h2>
-<p>경기 기록, 팀 명단, 선수 이름·등번호, 앱 설정은 기기 내 로컬 데이터베이스에 저장됩니다. 사용자가 직접 내보내기(CSV, PDF, 백업 파일)를 실행해 공유하거나 아래의 선택 공유 기능을 켜지 않는 한 이 데이터는 기기를 떠나지 않습니다. 기기의 표준 백업(예: iCloud 백업, Google 백업)에는 Apple 또는 Google의 약관에 따라 앱 데이터가 포함될 수 있습니다.</p>
+<p>경기 기록, 팀 명단, 선수 이름·등번호, 앱 설정은 기기 내 로컬 데이터베이스에 저장됩니다. 사용자가 직접 내보내기(CSV, PDF, 백업 파일)를 실행해 공유하거나 아래의 선택 공유 기능이나 Rally 클라우드를 켜지 않는 한 이 데이터는 기기를 떠나지 않습니다. 기기의 표준 백업(예: iCloud 백업, Google 백업)에는 Apple 또는 Google의 약관에 따라 앱 데이터가 포함될 수 있습니다.</p>
 
 <h2>선택 온라인 기능: 라이브 중계·공동 기록</h2>
 <p>특정 경기에 <strong>라이브 중계</strong> 또는 <strong>공동 기록</strong>을 켜면, 공유 코드를 아는 사람이 실시간 상황판을 보거나 기록을 도울 수 있도록 그 경기의 점수판 데이터가 서버(Supabase 호스팅, 대한민국 서울)로 전송됩니다: 팀 이름, 점수·세트 결과, 스탯, 선수 표시명, 그리고 공동 기록의 경우 보조 기록자가 스스로 정한 기록자 이름.</p>
@@ -117,32 +130,45 @@
 
 <h2>수집하지 않는 것</h2>
 <ul>
-  <li>계정·이메일·가입 절차 없음</li>
+  <li>Rally 클라우드에 로그인하지 않으면 계정·이메일 없음</li>
   <li>광고·광고 식별자·앱 간 추적 없음</li>
   <li>위치(정밀·대략 모두)·연락처·카메라·사진 수집·접근 없음</li>
   <li>사용 통계와 오류 보고에 이름·명단·점수·경기 기록 없음</li>
 </ul>
 
+<h2>Rally 클라우드(선택, 로그인과 기기 간 동기화)</h2>
+<p>Apple 또는 Google로 로그인하고 Rally 클라우드를 구독하면 팀, 선수, 경기, 훈련, 코드 타자 연습 기록을 앱마다 기기 3대까지 같게 맞춥니다. 앱 설정과 기록 항목 설정은 올리지 않고 기기마다 따로 둡니다.</p>
+<ul>
+  <li><strong>로그인하면 저장하는 것:</strong> 무작위 계정 ID, 로그인 수단, 이메일(Apple 「나의 이메일 가리기」를 쓰면 그 대리 주소만 받습니다). 등록한 기기마다 무작위 기기 ID, 기기 모델 이름, 마지막 접속 시각을 저장합니다. 비밀번호는 받지 않습니다.</li>
+  <li><strong>동기화를 켜면 저장하는 것:</strong> 위 기록의 내용입니다. 선수 이름과 등번호, 경기 기록과 통계, 훈련 출석, 선수 소감과 코치 메모, 코드 타자 연습 학생 이름과 결과가 들어갑니다. 「등번호만 올리기(이름 빼기)」를 고르면 선수와 코드 타자 연습 학생의 이름을 보내지 않고, 서버에 있던 이름도 지웁니다.</li>
+  <li><strong>저장 위치:</strong> 서버는 Supabase의 대한민국 서울 리전에 있습니다. 주고받는 데이터는 암호화됩니다. 로그인은 Apple 또는 Google이 처리합니다.</li>
+  <li><strong>구독:</strong> 로그인하면 앱이 계정 ID를 RevenueCat에 알려 구독이 계정을 따라가게 합니다. Rally 클라우드는 같은 개발사 앱 RallyBoard와 함께 쓰는 구독입니다. 두 앱에 같은 계정으로 로그인하면 어느 앱에서 구독해도 둘 다 열립니다. 동기화 데이터는 앱별로 따로 저장합니다.</li>
+  <li><strong>보관 기간:</strong> 60일 동안 접속하지 않은 기기는 기기 목록에서 빠집니다(기록은 남습니다). 두 기기가 같은 기록을 고쳐 한쪽 판이 밀리면, 밀린 판은 30일 동안 두었다가 지웁니다. 구독이 끝나고 180일이 지나면 동기화한 기록의 내용을 지웁니다. 지운 기록마다 무작위 ID와 시각만 담긴 작은 표시가 계정을 지울 때까지 남습니다. 옛 기기가 지운 기록을 되살리지 못하게 하려는 것입니다.</li>
+  <li><strong>계정 삭제:</strong> 앱에서 설정 → 계정·동기화 → 계정 → 계정 삭제를 누릅니다. 계정과 동기화 데이터가 RallyStat과 RallyBoard 모두에서 바로 지워집니다. 이 기기의 기록은 남겨 둘 수 있습니다. 계정을 지워도 구독은 해지되지 않으니 App Store나 Google Play에서 해지해 주세요. <a href="delete-account.html">계정 삭제 안내</a>도 참고하세요.</li>
+</ul>
+<p>로그인하지 않으면 계정을 만들지 않고 이 절의 어떤 것도 보내지 않습니다.</p>
+
 <h2>인앱 구매</h2>
-<p>RallyStat Pro를 구매하는 경우 결제는 전적으로 Apple(App Store) 또는 Google(Google Play)이 처리합니다. 구매 확인·복원을 위해 구매 관리 서비스인 RevenueCat을 사용하며, RevenueCat은 무작위로 생성된 익명 식별자와 구매 상태만 전달받습니다. 이름, 이메일, 경기 데이터는 절대 전달되지 않습니다. <a href="https://www.revenuecat.com/privacy">RevenueCat 개인정보처리방침</a>을 참고하세요.</p>
+<p>RallyStat Pro를 구매하는 경우 결제는 전적으로 Apple(App Store) 또는 Google(Google Play)이 처리합니다. 구매 확인·복원을 위해 구매 관리 서비스인 RevenueCat을 사용하며, RevenueCat은 무작위로 생성된 식별자(Rally 클라우드에 로그인하면 계정 ID)와 구매 상태만 전달받습니다. 이름, 이메일, 경기 데이터는 절대 전달되지 않습니다. Rally 클라우드 구독도 같은 방식입니다. <a href="https://www.revenuecat.com/privacy">RevenueCat 개인정보처리방침</a>을 참고하세요.</p>
 
 <h2>처리 위탁·국외 이전·보관 기간</h2>
 <p>앱은 동작과 개선을 위해 아래 서비스로 다음 정보를 보냅니다. 앱을 쓰는 동안 암호화된 연결(HTTPS)로 수시로 전송됩니다.</p>
 <ul>
-  <li><strong>PostHog Inc.</strong>(미국) — 사용 통계: 무작위 설치 ID, 화면·기능 사용 이벤트, 기기 종류·운영체제·앱 버전, 기기 언어·지역 설정(예: ko, KR). 1년 보관 뒤 삭제합니다.</li>
-  <li><strong>Functional Software Inc.(Sentry)</strong>(미국) — 오류 보고: 오류 내용과 코드 위치, 기기 종류·운영체제·앱 버전, 그리고 앱 시작·화면 표시에 걸린 시간 같은 성능 측정값 표본(약 10%). 30일 뒤 자동 삭제됩니다.</li>
-  <li><strong>RevenueCat Inc.</strong>(미국) — 구매 확인·복원: 무작위 식별자와 구매 상태. 삭제를 요청할 때까지 보관합니다.</li>
-  <li><strong>Expo(650 Industries, Inc.)</strong>(미국) — 앱 업데이트 확인: 설치마다 무작위로 만든 식별자(EAS 클라이언트 ID), 앱 버전, 플랫폼(iOS·Android).</li>
-  <li><strong>Supabase</strong>(서버: 대한민국 서울) — 라이브 중계·공동 기록을 켠 동안만: 위에 적은 해당 경기의 점수판 데이터. 공유를 끄거나 경기를 지우면 즉시 삭제됩니다.</li>
+  <li><strong>PostHog Inc.</strong>(미국), 사용 통계: 무작위 설치 ID, 화면·기능 사용 이벤트, 기기 종류·운영체제·앱 버전, 기기 언어·지역 설정(예: ko, KR). 1년 보관 뒤 삭제합니다.</li>
+  <li><strong>Functional Software Inc.(Sentry)</strong>(미국), 오류 보고: 오류 내용과 코드 위치, 기기 종류·운영체제·앱 버전, 그리고 앱 시작·화면 표시에 걸린 시간 같은 성능 측정값 표본(약 10%). 30일 뒤 자동 삭제됩니다.</li>
+  <li><strong>RevenueCat Inc.</strong>(미국), 구매 확인·복원: 무작위 식별자(Rally 클라우드에 로그인하면 계정 ID)와 구매 상태. 삭제를 요청할 때까지 보관합니다.</li>
+  <li><strong>Expo(650 Industries, Inc.)</strong>(미국), 앱 업데이트 확인: 설치마다 무작위로 만든 식별자(EAS 클라이언트 ID), 앱 버전, 플랫폼(iOS·Android).</li>
+  <li><strong>Supabase</strong>(서버: 대한민국 서울), 라이브 중계·공동 기록을 켠 동안: 위에 적은 해당 경기의 점수판 데이터, 공유를 끄거나 경기를 지우면 즉시 삭제. Rally 클라우드에 로그인한 경우: 계정, 기기 목록, 동기화한 기록. 보관 기간은 Rally 클라우드 절에 적은 대로입니다.</li>
+  <li><strong>Apple, Google</strong>, Rally 클라우드에 그 계정으로 로그인할 때만: 로그인 처리.</li>
 </ul>
 <p>통신 과정에서 기기의 IP 주소가 각 서비스에서 처리되지만, 사용 통계·오류 보고에는 저장하지 않으며 위치(정밀·대략 모두)는 수집하지 않습니다. 미국으로의 이전은 각 제공자가 제공하는 보호조치(예: EU 표준계약조항)에 따릅니다.</p>
 <p>거부 방법: 앱을 삭제하면 모든 전송이 멈춥니다. 이미 보낸 정보의 삭제는 <strong>syninasoft@gmail.com</strong>으로 요청해 주세요.</p>
 
 <h2>아동의 개인정보</h2>
-<p>RallyStat은 코치와 선수를 위한 도구이며, 아동을 포함한 누구의 개인정보도 의도적으로 수집하지 않습니다. 코치가 입력한 선수 이름은 위의 선택 공유 기능을 켜지 않는 한 코치의 기기에만 남습니다. 공유를 켜더라도 선수 표시는 기본적으로 등번호만이며, 공유를 끄는 즉시 서버 데이터가 삭제됩니다.</p>
+<p>RallyStat은 코치와 선수를 위한 도구이며, 아동을 포함한 누구의 개인정보도 의도적으로 수집하지 않습니다. 코치가 입력한 선수 이름은 라이브 중계, 공동 기록, Rally 클라우드 동기화를 켜지 않는 한 코치의 기기에만 남습니다. 라이브 중계와 공동 기록은 선수 표시가 기본적으로 등번호만이며, 공유를 끄는 즉시 서버 데이터가 삭제됩니다. Rally 클라우드 동기화에도 등번호만 올리는 선택이 있습니다.</p>
 
 <h2>선택과 삭제</h2>
-<p>앱에서 경기를 삭제하거나 설정 → 데이터 초기화를 실행하거나 앱을 삭제하면 기록한 데이터는 언제든 모두 지울 수 있습니다. 공유된 점수판 데이터는 공유를 끄면 삭제됩니다. 기기와 연결된 사용 통계·오류 보고의 삭제를 원하시면 이메일로 요청해 주세요. 저희는 사용자가 누구인지 모르므로 앱을 사용한 대략적인 시기와 기기를 알려 주시면 됩니다.</p>
+<p>앱에서 경기를 삭제하거나 설정 → 데이터 초기화를 실행하거나 앱을 삭제하면 기록한 데이터는 언제든 모두 지울 수 있습니다. 공유된 점수판 데이터는 공유를 끄면 삭제됩니다. 기기와 연결된 사용 통계·오류 보고의 삭제를 원하시면 이메일로 요청해 주세요. 저희는 사용자가 누구인지 모르므로 앱을 사용한 대략적인 시기와 기기를 알려 주시면 됩니다. Rally 클라우드 계정과 동기화 데이터를 지우려면 위 Rally 클라우드 절이나 <a href="delete-account.html">계정 삭제 안내</a>를 참고하세요.</p>
 
 <h2>변경</h2>
 <p>본 방침이 변경되면 새 시행일과 함께 이 주소에 게시됩니다.</p>
