@@ -21,8 +21,8 @@ import body_fix  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 APP = os.path.join(os.path.dirname(ROOT), 'volleyball-coach')
 BASE = 'https://syninasoft.github.io/rallystat-web/'
-TODAY = '2026-11-18'  # 소개 페이지 갱신일(sitemap lastmod·JSON-LD dateModified)
-CMP_DATE = '2026-10-27'  # 비교 페이지는 그대로
+TODAY = '2026-12-15'  # 소개 페이지 갱신일(sitemap lastmod·JSON-LD dateModified)
+CMP_DATE = '2026-12-15'  # 비교 페이지 갱신일(RallyStat 줄만, 다른 앱 사실은 10-27 확인)
 PRINT_URL = 'https://syninasoft.github.io/rallyboard-web/volleyball-rotation-sheets.html'
 ASC_ID = '6790425777'
 PKG = 'com.syninasoft.volleyballcoach'
@@ -184,6 +184,8 @@ def jsonld(code, t, copy, lead):
         'offers': [
             {'@type': 'Offer', 'name': 'RallyStat', 'price': '0', 'priceCurrency': 'USD'},
             {'@type': 'Offer', 'name': 'RallyStat Pro (one-time purchase)', 'price': '14.99', 'priceCurrency': 'USD'},
+            {'@type': 'Offer', 'name': 'Rally Cloud (optional subscription, monthly)', 'price': '1.99', 'priceCurrency': 'USD'},
+            {'@type': 'Offer', 'name': 'Rally Cloud (optional subscription, yearly)', 'price': '14.99', 'priceCurrency': 'USD'},
         ],
         'publisher': {'@type': 'Organization', 'name': 'SynIna Soft', 'url': 'https://syninasoft.github.io/',
                       'email': 'syninasoft@gmail.com'},
@@ -353,7 +355,7 @@ def sitemap():
     calts = ''.join('\n    <xhtml:link rel="alternate" hreflang="%s" href="%s"/>' % (x[1], cmp_url(x[0])) for x in LANGS)
     urls += ''.join('\n  <url>\n    <loc>%s</loc>\n    <lastmod>%s</lastmod>%s\n  </url>' % (cmp_url(x[0]), CMP_DATE, calts)
                     for x in LANGS)
-    for extra in ('support.html', 'privacy.html'):
+    for extra in ('support.html', 'privacy.html', 'delete-account.html'):
         urls += '\n  <url>\n    <loc>%s%s</loc>\n  </url>' % (BASE, extra)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">'

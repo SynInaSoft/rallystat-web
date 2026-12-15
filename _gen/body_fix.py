@@ -9,6 +9,8 @@ import io
 import json
 import os
 
+from cloud_fix import CLOUD  # 12-15 계정·구독 안내
+
 _tm = json.load(io.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'title_meta.json'), encoding='utf-8'))
 TITLE, META = _tm['T'], _tm['M']
 
@@ -159,6 +161,8 @@ R = {
         ('с трибуны — RallyStat', 'с трибуны, RallyStat'),
     ],
 }
+for _c, _prs in CLOUD.items():
+    R[_c] = R[_c] + _prs
 _used = set()
 
 

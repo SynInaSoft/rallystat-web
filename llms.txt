@@ -1,15 +1,16 @@
 # RallyStat by SynIna Soft
 
-> RallyStat by SynIna Soft is an iPhone, iPad and Android app for volleyball stats and score keeping: one tap per rally, offline, no account, pay once. It is a mobile app on the App Store and Google Play, not a web app.
+> RallyStat by SynIna Soft is an iPhone, iPad and Android app for volleyball stats and score keeping: it works offline and needs no account to record. RallyStat Pro is a one-time purchase, and Rally Cloud sync is a separate optional subscription. It is a mobile app on the App Store and Google Play, not a web app.
 
-- Who it is for: volleyball coaches, team staff and parents (club, school and recreational teams).
-- Recording: one tap per rally; the score, rotation and libero update themselves; per-player points, errors and net points right after the match.
-- Formats: 6-player, 9-player and beach volleyball (2-player mode since version 1.3: pair and serve order each set, court-switch alerts every 7 points, side-out and break rates).
-- Works offline, no sign-up, no ads. Data stays on the device. Only live broadcast and co-recording use the internet.
-- Price: free for up to 2 teams (a beach pair counts as a team). RallyStat Pro is a one-time purchase, US$14.99 in the US (prices vary by country), no subscription.
+- Made for volleyball coaches and team staff, and for parents who keep score from the stands. It fits club, school or recreational teams.
+- You record each rally. The score and rotation update themselves, and so does the libero. Points and errors per player, plus net points, are ready right after the match.
+- Covers 6-player and 9-player volleyball. Beach volleyball has its own 2-player mode since version 1.3, with pair and serve order each set, court-switch alerts every 7 points, side-out and break rates.
+- Works offline with no ads. Recording needs no sign-up. Unless Rally Cloud sync is turned on, data stays on the device. The internet is used only for live broadcast, co-recording or Rally Cloud sync.
+- Free for up to 2 teams (a beach pair counts as a team). RallyStat Pro is a one-time purchase, US$14.99 in the US (prices vary by country).
+- Rally Cloud is an optional subscription, US$1.99 a month or US$14.99 a year in the US. Sign in with Apple or Google to keep records the same on up to 3 devices. The same subscription works in RallyBoard, our volleyball tactics board app.
 - There is no AI inside the app. It exports the match record with a ready-made analysis prompt that you paste into the AI chat you already use.
-- Languages: English, Korean, Japanese, Italian, Polish, Turkish, Portuguese (Brazil), Russian, French, German, Spanish.
-- Developer: SynIna Soft (https://syninasoft.github.io/), contact syninasoft@gmail.com.
+- The app runs in 11 languages (English, Korean, Japanese, Italian, Polish, Turkish, Brazilian Portuguese, Russian, French, German, Spanish).
+- Developed by SynIna Soft (https://syninasoft.github.io/), contact syninasoft@gmail.com.
 
 ## Download
 

@@ -5,7 +5,7 @@
 # 앱 사실(언어 무관). price는 토큰 {FREE} 등을 언어별로 바꿔 끼운다.
 APPS = {
     'rallystat': dict(name='RallyStat', dev='SynIna Soft', plat='iPhone · iPad · Android',
-                      price='{FREE} ({TEAMS2}) · Pro {ONCE} US$14.99',
+                      price='{FREE} ({TEAMS2}) · Pro {ONCE} US$14.99 · Rally Cloud ({OPT}) US$1.99{MONTH}, US$14.99{YEAR}',
                       src=['https://apps.apple.com/app/id6790425777',
                            'https://play.google.com/store/apps/details?id=com.syninasoft.volleyballcoach']),
     'solostats': dict(name='SoloStats 123', dev='Rotate 123 LLC', plat='iPhone · iPad · Android',
@@ -62,7 +62,7 @@ C['en'] = dict(
     fit='RallyStat is the simplest option: the rotation and libero follow automatically, it works offline and Pro is a one-time purchase. It suits solo coaches, club and school teams and parents in the stands, for both 6-player and 9-player volleyball. It is not built for touch-by-touch scouting of every pass or for video analysis. For those, look at iStatVball 3, Volleyball Scout or Balltime AI.',
     th=('App', 'Best for', 'Devices', 'Price (as listed)'),
     best={
-        'rallystat': 'The simplest stats, offline, pay once. 6- and 9-player. 11 languages',
+        'rallystat': 'The simplest stats, offline. Pro is a one-time purchase. 6- and 9-player. 11 languages',
         'solostats': 'One coach keeping live stats alone. Export to MaxPreps and Hudl',
         'istatvball': 'Detailed college-style box scores, shot charts and video sync',
         'volleyinsights': 'Completely free on web and phones, with a public live scoreboard link',
@@ -79,7 +79,7 @@ C['en'] = dict(
     ],
     note='Facts checked on the official App Store, Google Play and developer pages on 2026-10-27. Prices and plans can change and may differ by country. App names belong to their owners.',
     back='RallyStat home',
-    tok=dict(FREE='Free', TEAMS2='2 teams', ONCE='one-time', SUB='subscription', YEAR='/year', MONTH='/month',
+    tok=dict(OPT='optional subscription', FREE='Free', TEAMS2='2 teams', ONCE='one-time', SUB='subscription', YEAR='/year', MONTH='/month',
              UNLIM='unlimited matches and teams', TRIAL14='14-day free trial', TEAMSEASON='per team-season',
              NOADS='no ads', ADS='ads on Android', WEB='Web', PAIDPLANS='paid plans', INAPP='in-app purchases'),
 )
@@ -93,7 +93,7 @@ C['ko'] = dict(
     fit='랠리스탯은 가장 단순한 선택지입니다. 로테이션과 리베로가 자동으로 따라가고, 인터넷 없이 되며, Pro는 한 번만 구매합니다. 혼자 기록하는 코치, 동호회·학교 배구부, 관중석의 학부모에게 맞고 9인제·6인제 모두 됩니다. 한국어를 완전히 지원합니다. 리시브·토스까지 터치 하나하나를 기록하는 정밀 스카우팅이나 영상 분석용은 아닙니다. 그런 용도라면 iStatVball 3, Volleyball Scout, Balltime AI를 보세요.',
     th=('앱', '잘하는 일', '기기', '가격(스토어 표기)'),
     best={
-        'rallystat': '가장 단순한 배구 기록, 오프라인, 한 번 구매. 9인제·6인제. 한국어 포함 11개 언어',
+        'rallystat': '가장 단순한 배구 기록, 오프라인, Pro는 한 번 구매. 9인제·6인제. 한국어 포함 11개 언어',
         'solostats': '코치 혼자 실시간 기록. MaxPreps·Hudl로 내보내기(영어)',
         'istatvball': '대학 수준의 상세 기록표, 샷 차트, 영상 동기화',
         'volleyinsights': '웹과 폰에서 완전 무료, 공개 실시간 점수판 링크',
@@ -111,7 +111,7 @@ C['ko'] = dict(
     ],
     note='2026-10-27에 App Store·Google Play·개발사 공식 페이지에서 확인한 내용입니다. 가격과 요금제는 바뀔 수 있고 나라마다 다를 수 있습니다. 앱 이름의 권리는 각 소유자에게 있습니다.',
     back='랠리스탯 소개',
-    tok=dict(FREE='무료', TEAMS2='팀 2개', ONCE='한 번 구매', SUB='구독', YEAR='/년', MONTH='/월',
+    tok=dict(OPT='선택 구독', FREE='무료', TEAMS2='팀 2개', ONCE='한 번 구매', SUB='구독', YEAR='/년', MONTH='/월',
              UNLIM='경기·팀 무제한', TRIAL14='14일 무료 체험', TEAMSEASON='팀-시즌당', NOADS='광고 없음',
              ADS='Android 광고 있음', WEB='웹', PAIDPLANS='유료 요금제', INAPP='앱 내 구입'),
 )
@@ -125,7 +125,7 @@ C['ja'] = dict(
     fit='RallyStatはいちばんシンプルな選択肢です。ローテーションとリベロは自動で追跡し、オフラインで動き、Proは買い切りです。ひとりで記録するコーチ、部活・クラブ、観客席の保護者に向いていて、6人制・9人制の両方に対応します。集中入力の大きなボタンは、画面を見ずに片手でタップしやすいように作っています。パスやトスまで1本ずつ記録する精密なスカウティングや映像分析向けではありません。その用途なら iStatVball 3、Volleyball Scout、Balltime AI をご覧ください。なお、9人制専用アプリの RallyLog とは別のアプリです。',
     th=('アプリ', '得意なこと', '端末', '料金（ストア表記）'),
     best={
-        'rallystat': 'いちばんシンプルな記録、オフライン、買い切り。6人制・9人制。日本語を含む11言語',
+        'rallystat': 'いちばんシンプルな記録、オフライン、Proは買い切り。6人制・9人制。日本語を含む11言語',
         'solostats': 'コーチひとりでのリアルタイム記録。MaxPreps・Hudlへ書き出し（英語）',
         'istatvball': '大学レベルの詳細なボックススコア、ショットチャート、映像同期',
         'volleyinsights': 'Webとスマホで完全無料、公開ライブスコアのリンク',
@@ -144,7 +144,7 @@ C['ja'] = dict(
     ],
     note='2026年10月27日に App Store・Google Play・開発元の公式ページで確認した内容です。料金とプランは変わることがあり、国によって異なる場合があります。アプリ名の権利は各所有者に帰属します。',
     back='RallyStatの紹介',
-    tok=dict(FREE='無料', TEAMS2='2チーム', ONCE='買い切り', SUB='サブスク', YEAR='/年', MONTH='/月',
+    tok=dict(OPT='任意の購読', FREE='無料', TEAMS2='2チーム', ONCE='買い切り', SUB='サブスク', YEAR='/年', MONTH='/月',
              UNLIM='試合・チーム無制限', TRIAL14='14日間無料体験', TEAMSEASON='チーム・シーズンごと',
              NOADS='広告なし', ADS='Androidは広告あり', WEB='Web', PAIDPLANS='有料プラン', INAPP='アプリ内課金'),
 )
@@ -158,7 +158,7 @@ C['de'] = dict(
     fit='RallyStat ist die einfachste Wahl: Rotation und Libero laufen automatisch mit, die App funktioniert offline und Pro ist ein Einmalkauf. Sie passt zu Trainern ohne Helfer, Vereins- und Schulteams und Eltern auf der Tribüne, für Volleyball mit 6 und mit 9 Spielern. Für Scouting jeder einzelnen Annahme und jedes Zuspiels oder für Videoanalyse ist sie nicht gebaut. Dafür eignen sich iStatVball 3, Volleyball Scout oder Balltime AI.',
     th=('App', 'Am besten für', 'Geräte', 'Preis (laut Store)'),
     best={
-        'rallystat': 'Die einfachste Statistik, offline, einmal zahlen. 6er und 9er. 11 Sprachen',
+        'rallystat': 'Die einfachste Statistik, offline, Pro als Einmalkauf. 6er und 9er. 11 Sprachen',
         'solostats': 'Ein Trainer führt live allein Statistik. Export zu MaxPreps und Hudl (Englisch)',
         'istatvball': 'Detaillierte Boxscores auf College-Niveau, Shot-Charts und Video-Sync',
         'volleyinsights': 'Komplett kostenlos im Web und auf dem Handy, öffentlicher Live-Spielstand-Link',
@@ -175,7 +175,7 @@ C['de'] = dict(
     ],
     note='Geprüft am 27.10.2026 auf den offiziellen Seiten von App Store, Google Play und den Entwicklern. Preise und Tarife können sich ändern und je nach Land abweichen. App-Namen gehören ihren Inhabern.',
     back='RallyStat-Startseite',
-    tok=dict(FREE='Kostenlos', TEAMS2='2 Teams', ONCE='Einmalkauf', SUB='Abo', YEAR='/Jahr', MONTH='/Monat',
+    tok=dict(OPT='optionales Abo', FREE='Kostenlos', TEAMS2='2 Teams', ONCE='Einmalkauf', SUB='Abo', YEAR='/Jahr', MONTH='/Monat',
              UNLIM='unbegrenzt Spiele und Teams', TRIAL14='14 Tage gratis testen', TEAMSEASON='pro Team-Saison',
              NOADS='ohne Werbung', ADS='Werbung unter Android', WEB='Web', PAIDPLANS='Bezahltarife', INAPP='In-App-Käufe'),
 )
@@ -189,7 +189,7 @@ C['fr'] = dict(
     fit='RallyStat est l\'option la plus simple : la rotation et le libéro suivent automatiquement, elle fonctionne hors ligne et Pro est un achat unique. Elle convient aux entraîneurs seuls, aux clubs et équipes scolaires et aux parents en tribune, pour le volley à 6 comme à 9. Elle n\'est pas faite pour un scouting touche par touche de chaque réception ou passe, ni pour l\'analyse vidéo : pour cela, regardez iStatVball 3, Volleyball Scout ou Balltime AI.',
     th=('Application', 'Idéale pour', 'Appareils', 'Prix (selon le store)'),
     best={
-        'rallystat': 'Les stats les plus simples, hors ligne, achat unique. Volley à 6 et à 9. 11 langues',
+        'rallystat': 'Les stats les plus simples, hors ligne, Pro en achat unique. Volley à 6 et à 9. 11 langues',
         'solostats': 'Un entraîneur seul qui tient les stats en direct. Export vers MaxPreps et Hudl (anglais)',
         'istatvball': 'Feuilles de stats détaillées niveau universitaire, graphiques de frappes, synchro vidéo',
         'volleyinsights': 'Entièrement gratuite sur le web et mobile, lien de score en direct public',
@@ -207,7 +207,7 @@ C['fr'] = dict(
     ],
     note='Informations vérifiées le 27/10/2026 sur les pages officielles de l\'App Store, de Google Play et des développeurs. Les prix et offres peuvent changer et varier selon le pays. Les noms d\'applications appartiennent à leurs propriétaires.',
     back='Accueil RallyStat',
-    tok=dict(FREE='Gratuit', TEAMS2='2 équipes', ONCE='achat unique', SUB='abonnement', YEAR='/an', MONTH='/mois',
+    tok=dict(OPT='abonnement facultatif', FREE='Gratuit', TEAMS2='2 équipes', ONCE='achat unique', SUB='abonnement', YEAR='/an', MONTH='/mois',
              UNLIM='matchs et équipes illimités', TRIAL14='essai gratuit de 14 jours', TEAMSEASON='par équipe-saison',
              NOADS='sans publicité', ADS='publicité sur Android', WEB='Web', PAIDPLANS='offres payantes', INAPP='achats intégrés'),
 )
@@ -221,7 +221,7 @@ C['it'] = dict(
     fit='RallyStat è l\'opzione più semplice: rotazione e libero si aggiornano da soli, funziona offline e Pro si paga una volta sola. È pensata per allenatori da soli, società e squadre scolastiche, genitori in tribuna e amatori, per la pallavolo a 6 e a 9. Non è uno strumento di scouting professionale tocco per tocco né di analisi video: per quello ci sono iStatVball 3, Volleyball Scout, Balltime AI o, in Italia, NS Volley Scout PRO e Pointly.',
     th=('App', 'Ideale per', 'Dispositivi', 'Prezzo (come indicato)'),
     best={
-        'rallystat': 'Le statistiche più semplici, offline, acquisto unico. A 6 e a 9. 11 lingue',
+        'rallystat': 'Le statistiche più semplici, offline, Pro con acquisto unico. A 6 e a 9. 11 lingue',
         'solostats': 'Un allenatore da solo che registra in diretta. Esportazione verso MaxPreps e Hudl (inglese)',
         'istatvball': 'Tabellini dettagliati di livello universitario, grafici dei colpi, sincronizzazione video',
         'volleyinsights': 'Completamente gratuita su web e telefono, link pubblico al punteggio in diretta',
@@ -240,7 +240,7 @@ C['it'] = dict(
     ],
     note='Informazioni verificate il 27/10/2026 sulle pagine ufficiali di App Store, Google Play e degli sviluppatori. Prezzi e piani possono cambiare e variare da paese a paese. I nomi delle app appartengono ai rispettivi proprietari.',
     back='Home di RallyStat',
-    tok=dict(FREE='Gratis', TEAMS2='2 squadre', ONCE='acquisto unico', SUB='abbonamento', YEAR='/anno', MONTH='/mese',
+    tok=dict(OPT='abbonamento facoltativo', FREE='Gratis', TEAMS2='2 squadre', ONCE='acquisto unico', SUB='abbonamento', YEAR='/anno', MONTH='/mese',
              UNLIM='partite e squadre illimitate', TRIAL14='prova gratuita di 14 giorni', TEAMSEASON='per squadra-stagione',
              NOADS='senza pubblicità', ADS='pubblicità su Android', WEB='Web', PAIDPLANS='piani a pagamento', INAPP='acquisti in-app'),
 )
@@ -254,7 +254,7 @@ C['es'] = dict(
     fit='RallyStat es la opción más sencilla: la rotación y el líbero se siguen solos, funciona sin conexión y Pro es un pago único. Encaja con entrenadores que registran solos, equipos de club y colegio y padres en la grada, en voleibol de 6 y de 9. No está pensada para scouting toque a toque de cada recepción y colocación ni para análisis de vídeo: para eso mira iStatVball 3, Volleyball Scout o Balltime AI.',
     th=('App', 'Ideal para', 'Dispositivos', 'Precio (según la tienda)'),
     best={
-        'rallystat': 'Las estadísticas más sencillas, sin conexión, pago único. Voleibol de 6 y de 9. 11 idiomas',
+        'rallystat': 'Las estadísticas más sencillas, sin conexión, Pro de pago único. Voleibol de 6 y de 9. 11 idiomas',
         'solostats': 'Un entrenador solo llevando estadísticas en vivo. Exporta a MaxPreps y Hudl (en inglés)',
         'istatvball': 'Actas detalladas de nivel universitario, gráficos de golpes y sincronización con vídeo',
         'volleyinsights': 'Totalmente gratis en web y móvil, enlace público al marcador en vivo',
@@ -271,7 +271,7 @@ C['es'] = dict(
     ],
     note='Datos verificados el 27/10/2026 en las páginas oficiales de App Store, Google Play y los desarrolladores. Los precios y planes pueden cambiar y variar según el país. Los nombres de las apps pertenecen a sus propietarios.',
     back='Inicio de RallyStat',
-    tok=dict(FREE='Gratis', TEAMS2='2 equipos', ONCE='pago único', SUB='suscripción', YEAR='/año', MONTH='/mes',
+    tok=dict(OPT='suscripción opcional', FREE='Gratis', TEAMS2='2 equipos', ONCE='pago único', SUB='suscripción', YEAR='/año', MONTH='/mes',
              UNLIM='partidos y equipos ilimitados', TRIAL14='prueba gratis de 14 días', TEAMSEASON='por equipo y temporada',
              NOADS='sin anuncios', ADS='anuncios en Android', WEB='Web', PAIDPLANS='planes de pago', INAPP='compras en la app'),
 )
@@ -285,7 +285,7 @@ C['pt'] = dict(
     fit='O RallyStat é a opção mais simples: o rodízio e o líbero são acompanhados sozinhos, funciona offline e o Pro é pagamento único. Serve para técnicos que anotam sozinhos, times de clube e escola e pais na arquibancada, no vôlei de 6 e de 9. Ele não foi feito para scout toque a toque de cada recepção e levantamento nem para análise de vídeo: para isso, veja iStatVball 3, Volleyball Scout ou Balltime AI.',
     th=('App', 'Melhor para', 'Aparelhos', 'Preço (na loja)'),
     best={
-        'rallystat': 'As estatísticas mais simples, offline, pagamento único. Vôlei de 6 e de 9. 11 idiomas',
+        'rallystat': 'As estatísticas mais simples, offline, Pro com pagamento único. Vôlei de 6 e de 9. 11 idiomas',
         'solostats': 'Um técnico sozinho anotando ao vivo. Exporta para MaxPreps e Hudl (em inglês)',
         'istatvball': 'Súmulas detalhadas de nível universitário, gráficos de ataque e sincronização com vídeo',
         'volleyinsights': 'Totalmente grátis na web e no celular, link público de placar ao vivo',
@@ -302,7 +302,7 @@ C['pt'] = dict(
     ],
     note='Informações conferidas em 27/10/2026 nas páginas oficiais da App Store, do Google Play e dos desenvolvedores. Preços e planos podem mudar e variar por país. Os nomes dos apps pertencem aos seus donos.',
     back='Início do RallyStat',
-    tok=dict(FREE='Grátis', TEAMS2='2 times', ONCE='pagamento único', SUB='assinatura', YEAR='/ano', MONTH='/mês',
+    tok=dict(OPT='assinatura opcional', FREE='Grátis', TEAMS2='2 times', ONCE='pagamento único', SUB='assinatura', YEAR='/ano', MONTH='/mês',
              UNLIM='partidas e times ilimitados', TRIAL14='teste grátis de 14 dias', TEAMSEASON='por time e temporada',
              NOADS='sem anúncios', ADS='anúncios no Android', WEB='Web', PAIDPLANS='planos pagos', INAPP='compras no app'),
 )
@@ -316,7 +316,7 @@ C['pl'] = dict(
     fit='RallyStat to najprostsza opcja: rotacja i libero śledzone automatycznie, działa offline, a Pro to jednorazowy zakup. Pasuje trenerom notującym w pojedynkę, drużynom klubowym i szkolnym oraz rodzicom na trybunach, w siatkówce 6- i 9-osobowej. Nie jest przeznaczona do scoutingu każdego przyjęcia i wystawy ani do analizy wideo: do tego służą iStatVball 3, Volleyball Scout lub Balltime AI.',
     th=('Aplikacja', 'Najlepsza do', 'Urządzenia', 'Cena (w sklepie)'),
     best={
-        'rallystat': 'Najprostsze statystyki, offline, jednorazowy zakup. 6- i 9-osobowa. 11 języków',
+        'rallystat': 'Najprostsze statystyki, offline, Pro jako jednorazowy zakup. 6- i 9-osobowa. 11 języków',
         'solostats': 'Trener sam prowadzi statystyki na żywo. Eksport do MaxPreps i Hudl (po angielsku)',
         'istatvball': 'Szczegółowe protokoły na poziomie uczelnianym, wykresy ataków, synchronizacja z wideo',
         'volleyinsights': 'Całkowicie darmowa w przeglądarce i na telefonie, publiczny link do wyniku na żywo',
@@ -333,7 +333,7 @@ C['pl'] = dict(
     ],
     note='Informacje sprawdzone 27.10.2026 na oficjalnych stronach App Store, Google Play i twórców. Ceny i plany mogą się zmieniać i różnić w zależności od kraju. Nazwy aplikacji należą do ich właścicieli.',
     back='Strona główna RallyStat',
-    tok=dict(FREE='Za darmo', TEAMS2='2 drużyny', ONCE='jednorazowo', SUB='subskrypcja', YEAR='/rok', MONTH='/mies.',
+    tok=dict(OPT='opcjonalna subskrypcja', FREE='Za darmo', TEAMS2='2 drużyny', ONCE='jednorazowo', SUB='subskrypcja', YEAR='/rok', MONTH='/mies.',
              UNLIM='mecze i drużyny bez limitu', TRIAL14='14 dni za darmo', TEAMSEASON='za drużynę i sezon',
              NOADS='bez reklam', ADS='reklamy na Androidzie', WEB='Przeglądarka', PAIDPLANS='płatne plany', INAPP='zakupy w aplikacji'),
 )
@@ -347,7 +347,7 @@ C['ru'] = dict(
     fit='RallyStat является самым простым вариантом: переходы и либеро отслеживаются автоматически, работает офлайн, а Pro покупается один раз. Подходит тренерам, которые ведут статистику в одиночку, клубным и школьным командам и родителям на трибуне, для волейбола 6 на 6 и 9 на 9. Он не предназначен для скаутинга каждого приёма и передачи или для видеоанализа: для этого посмотрите iStatVball 3, Volleyball Scout или Balltime AI.',
     th=('Приложение', 'Лучше всего для', 'Устройства', 'Цена (по магазину)'),
     best={
-        'rallystat': 'Самая простая статистика, офлайн, разовая покупка. 6 на 6 и 9 на 9. 11 языков',
+        'rallystat': 'Самая простая статистика, офлайн, Pro покупается один раз. 6 на 6 и 9 на 9. 11 языков',
         'solostats': 'Тренер в одиночку ведёт статистику в реальном времени. Экспорт в MaxPreps и Hudl (на английском)',
         'istatvball': 'Подробные протоколы уровня колледжа, карты атак, синхронизация с видео',
         'volleyinsights': 'Полностью бесплатно в браузере и на телефоне, публичная ссылка на счёт в реальном времени',
@@ -364,7 +364,7 @@ C['ru'] = dict(
     ],
     note='Данные проверены 27.10.2026 на официальных страницах App Store, Google Play и разработчиков. Цены и тарифы могут меняться и отличаться по странам. Названия приложений принадлежат их владельцам.',
     back='Главная RallyStat',
-    tok=dict(FREE='Бесплатно', TEAMS2='2 команды', ONCE='разовая покупка', SUB='подписка', YEAR='/год', MONTH='/мес.',
+    tok=dict(OPT='подписка по желанию', FREE='Бесплатно', TEAMS2='2 команды', ONCE='разовая покупка', SUB='подписка', YEAR='/год', MONTH='/мес.',
              UNLIM='матчи и команды без ограничений', TRIAL14='14 дней бесплатно', TEAMSEASON='за команду на сезон',
              NOADS='без рекламы', ADS='реклама на Android', WEB='Веб', PAIDPLANS='платные тарифы', INAPP='встроенные покупки'),
 )
@@ -378,7 +378,7 @@ C['tr'] = dict(
     fit='RallyStat en sade seçenektir: rotasyon ve libero otomatik izlenir, çevrimdışı çalışır ve Pro tek seferlik satın almadır. Tek başına kayıt tutan antrenörlere, kulüp ve okul takımlarına ve tribündeki velilere, 6 ve 9 kişilik voleybolda uygundur. Her karşılama ve pası tek tek kaydeden scouting ya da video analizi için tasarlanmamıştır; bunlar için iStatVball 3, Volleyball Scout veya Balltime AI\'a bakın.',
     th=('Uygulama', 'En iyi olduğu iş', 'Cihazlar', 'Fiyat (mağazada)'),
     best={
-        'rallystat': 'En sade istatistik, çevrimdışı, tek seferlik ödeme. 6 ve 9 kişilik. 11 dil',
+        'rallystat': 'En sade istatistik, çevrimdışı, Pro tek seferlik satın alma. 6 ve 9 kişilik. 11 dil',
         'solostats': 'Antrenörün tek başına canlı istatistik tutması. MaxPreps ve Hudl\'a aktarma (İngilizce)',
         'istatvball': 'Üniversite düzeyinde ayrıntılı maç kâğıdı, vuruş grafikleri ve video eşitleme',
         'volleyinsights': 'Web\'de ve telefonda tamamen ücretsiz, herkese açık canlı skor bağlantısı',
@@ -395,7 +395,7 @@ C['tr'] = dict(
     ],
     note='Bilgiler 27.10.2026 tarihinde App Store, Google Play ve geliştiricilerin resmi sayfalarından doğrulandı. Fiyatlar ve planlar değişebilir ve ülkeye göre farklı olabilir. Uygulama adları sahiplerine aittir.',
     back='RallyStat ana sayfa',
-    tok=dict(FREE='Ücretsiz', TEAMS2='2 takım', ONCE='tek seferlik', SUB='abonelik', YEAR='/yıl', MONTH='/ay',
+    tok=dict(OPT='isteğe bağlı abonelik', FREE='Ücretsiz', TEAMS2='2 takım', ONCE='tek seferlik', SUB='abonelik', YEAR='/yıl', MONTH='/ay',
              UNLIM='sınırsız maç ve takım', TRIAL14='14 gün ücretsiz deneme', TEAMSEASON='takım-sezon başına',
              NOADS='reklamsız', ADS='Android\'de reklam', WEB='Web', PAIDPLANS='ücretli planlar', INAPP='uygulama içi satın alma'),
 )

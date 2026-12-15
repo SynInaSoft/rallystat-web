@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RallyStat：バレーボール記録・スコアアプリ</title>
-<meta name="description" content="コーチと保護者のためのバレーボール記録アプリ。スコア・ローテーション・選手記録をオフラインで。アカウント不要、買い切り。iPhone・iPad・Android対応。">
+<meta name="description" content="コーチと保護者のためのバレーボール記録アプリ。スコア・ローテーション・選手記録をオフラインで。記録にアカウント不要。Proは買い切り、クラウド同期は任意。iPhone・iPad・Android対応。">
 <link rel="canonical" href="https://syninasoft.github.io/rallystat-web/index.ja.html">
 <link rel="alternate" hreflang="en" href="https://syninasoft.github.io/rallystat-web/">
 <link rel="alternate" hreflang="es" href="https://syninasoft.github.io/rallystat-web/index.es.html">
@@ -21,7 +21,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="RallyStat">
 <meta property="og:title" content="RallyStat：バレーボール記録・スコアアプリ">
-<meta property="og:description" content="コーチと保護者のためのバレーボール記録アプリ。スコア・ローテーション・選手記録をオフラインで。アカウント不要、買い切り。iPhone・iPad・Android対応。">
+<meta property="og:description" content="コーチと保護者のためのバレーボール記録アプリ。スコア・ローテーション・選手記録をオフラインで。記録にアカウント不要。Proは買い切り、クラウド同期は任意。iPhone・iPad・Android対応。">
 <meta property="og:url" content="https://syninasoft.github.io/rallystat-web/index.ja.html">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:locale:alternate" content="en_US">
@@ -87,7 +87,7 @@ a{color:var(--link)}</style>
   "랠리스탯",
   "랠리스탯 : 배구 기록·통계"
  ],
- "description": "SynIna SoftのRallyStatは、バレーボールの記録・スコア付けのためのiPhone・iPad・Androidアプリです。オフライン、アカウント不要、買い切り。ラリーごとに記録すれば、スコア・ローテーション・選手の記録はアプリが自動でまとめます。さらに詳しく見たいときは、試合記録と分析の依頼文をひとつのファイルにします。ふだん使っているAIチャットに送るか貼り付ければ、どこで得点・失点したかと次に直すべき点を、AIが根拠の数字つきで整理します。",
+ "description": "SynIna SoftのRallyStatは、バレーボールの記録・スコア付けのためのiPhone・iPad・Androidアプリです。オフラインで動き、記録にアカウントはいりません。Proは買い切りです。ラリーごとに記録すれば、スコア・ローテーション・選手の記録はアプリが自動でまとめます。さらに詳しく見たいときは、試合記録と分析の依頼文をひとつのファイルにします。ふだん使っているAIチャットに送るか貼り付ければ、どこで得点・失点したかと次に直すべき点を、AIが根拠の数字つきで整理します。",
  "url": "https://syninasoft.github.io/rallystat-web/index.ja.html",
  "applicationCategory": "SportsApplication",
  "operatingSystem": "iOS, iPadOS, Android",
@@ -109,7 +109,7 @@ a{color:var(--link)}</style>
   "https://apps.apple.com/app/id6790425777",
   "https://play.google.com/store/apps/details?id=com.syninasoft.volleyballcoach"
  ],
- "dateModified": "2026-11-18",
+ "dateModified": "2026-12-15",
  "downloadUrl": [
   "https://apps.apple.com/app/id6790425777",
   "https://play.google.com/store/apps/details?id=com.syninasoft.volleyballcoach"
@@ -124,6 +124,18 @@ a{color:var(--link)}</style>
   {
    "@type": "Offer",
    "name": "RallyStat Pro (one-time purchase)",
+   "price": "14.99",
+   "priceCurrency": "USD"
+  },
+  {
+   "@type": "Offer",
+   "name": "Rally Cloud (optional subscription, monthly)",
+   "price": "1.99",
+   "priceCurrency": "USD"
+  },
+  {
+   "@type": "Offer",
+   "name": "Rally Cloud (optional subscription, yearly)",
    "price": "14.99",
    "priceCurrency": "USD"
   }
@@ -211,7 +223,7 @@ a{color:var(--link)}</style>
    "name": "インターネットがなくても使えますか？",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "はい。記録・スタッツ・レポートはすべてオフラインで使えます。インターネットを使うのはライブ中継と共同記録だけで、オンにしている間だけです。"
+    "text": "はい。記録・スタッツ・レポートはすべてオフラインで使えます。インターネットを使うのはライブ中継と共同記録、Rallyクラウドの同期だけで、オンにしている間だけです。"
    }
   },
   {
@@ -235,7 +247,7 @@ a{color:var(--link)}</style>
    "name": "アカウントは必要ですか？",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "いいえ。登録も広告もありません。データは端末内に保存されます。"
+    "text": "記録するだけなら不要です。ログインするのは、記録を3台までの端末でそろえる任意の購読「Rallyクラウド」を使うときだけです。使わなければ、データは端末内に保存されます。"
    }
   },
   {
@@ -254,11 +266,11 @@ a{color:var(--link)}</style>
 <main>
 <nav class="langs" aria-label="言語"><a href="index.html" hreflang="en" lang="en">English</a> <a href="index.es.html" hreflang="es" lang="es">Español</a> <a href="index.pt.html" hreflang="pt" lang="pt-BR">Português</a> <a href="index.tr.html" hreflang="tr" lang="tr">Türkçe</a> <a href="index.fr.html" hreflang="fr" lang="fr">Français</a> <b>日本語</b> <a href="index.ko.html" hreflang="ko" lang="ko">한국어</a> <a href="index.de.html" hreflang="de" lang="de">Deutsch</a> <a href="index.it.html" hreflang="it" lang="it">Italiano</a> <a href="index.pl.html" hreflang="pl" lang="pl">Polski</a> <a href="index.ru.html" hreflang="ru" lang="ru">Русский</a></nav>
 <h1>RallyStat: バレーボール記録・スコア</h1>
-<p class="updated">最終更新日：<time datetime="2026-11-18">2026年11月18日</time></p>
-<p class="lead">SynIna SoftのRallyStatは、バレーボールの記録・スコア付けのためのiPhone・iPad・Androidアプリです。オフライン、アカウント不要、買い切り。ラリーごとに記録すれば、スコア・ローテーション・選手の記録はアプリが自動でまとめます。さらに詳しく見たいときは、試合記録と分析の依頼文をひとつのファイルにします。ふだん使っているAIチャットに送るか貼り付ければ、どこで得点・失点したかと次に直すべき点を、AIが根拠の数字つきで整理します。</p>
+<p class="updated">最終更新日：<time datetime="2026-12-15">2026年12月15日</time></p>
+<p class="lead">SynIna SoftのRallyStatは、バレーボールの記録・スコア付けのためのiPhone・iPad・Androidアプリです。オフラインで動き、記録にアカウントはいりません。Proは買い切りです。ラリーごとに記録すれば、スコア・ローテーション・選手の記録はアプリが自動でまとめます。さらに詳しく見たいときは、試合記録と分析の依頼文をひとつのファイルにします。ふだん使っているAIチャットに送るか貼り付ければ、どこで得点・失点したかと次に直すべき点を、AIが根拠の数字つきで整理します。</p>
 <div class="stores"><a href="https://apps.apple.com/jp/app/id6790425777">App Storeからダウンロード</a><a class="play" href="https://play.google.com/store/apps/details?id=com.syninasoft.volleyballcoach&amp;hl=ja">Google Playで手に入れよう</a></div>
 <div class="shots"><img src="img/ja-shot-2.webp" width="480" height="1040" alt="RallyStat: 複数の端末で一緒に記録。補助端末の入力がリアルタイムで統合" loading="eager" decoding="async"><img src="img/ja-shot-4.webp" width="480" height="1040" alt="RallyStat: データが試合を語る。得点・ミス・選手の貢献" loading="lazy" decoding="async"><img src="img/ja-shot-6.webp" width="480" height="1040" alt="RallyStat: ローテ・リベロは自動で。ポジション・サーブ・交代を自動追跡" loading="lazy" decoding="async"></div>
-<section class="glance"><h2>RallyStatの特長</h2><ul><li>AI分析の依頼文：試合記録と依頼文を書き出して、ふだん使っているAIチャットに貼り付け（無料は試合の集計、Proはラリー単位の全記録。両チームを記録すれば相手チームも）</li><li>共同記録：2人目のコーチが自分のスマホで一緒に記録し、リアルタイムで合流</li><li>ラリーごとに記録：スコア・ローテーション・リベロは自動で更新</li><li>6人制・9人制・ビーチバレー（2人制）に対応</li><li>記録はオフラインで動作、アカウント・広告なし</li><li>2チームまで無料。RallyStat Proは買い切り（米国ではUS$14.99、国により価格は異なります）、サブスクなし</li><li>iPhone・iPad・Android、11言語：日本語に完全対応</li></ul></section>
+<section class="glance"><h2>RallyStatの特長</h2><ul><li>AI分析の依頼文：試合記録と依頼文を書き出して、ふだん使っているAIチャットに貼り付け（無料は試合の集計、Proはラリー単位の全記録。両チームを記録すれば相手チームも）</li><li>共同記録：2人目のコーチが自分のスマホで一緒に記録し、リアルタイムで合流</li><li>ラリーごとに記録：スコア・ローテーション・リベロは自動で更新</li><li>6人制・9人制・ビーチバレー（2人制）に対応</li><li>記録はオフラインで動作、アカウント不要、広告なし</li><li>2チームまで無料。RallyStat Proは買い切り（米国ではUS$14.99、国により価格は異なります）。Rallyクラウドの同期は別の任意の購読です</li><li>iPhone・iPad・Android、11言語：日本語に完全対応</li></ul></section>
 <h2>おすすめのバレーボール記録アプリは？</h2>
 <p>試合後に何が欲しいかで変わります。RallyStatは「記録は速く、結果は読みやすく」を目指しました。ラリーごとに記録すれば、選手ごとの得点・ミス・純得点はアプリがすぐに計算します。さらに詳しく見たいときは、試合記録と分析の依頼文を書き出してふだん使っているAIチャットに入れれば、どこで得点・失点したかを根拠の数字つきで説明してもらえます。レセプションやトスまで1本ずつ記録する精密なスカウティングや映像分析が必要なら、専用のスカウティングツールのほうが合うかもしれません。</p>
 <p><a href="compare.ja.html">バレーボール記録アプリの比較 →</a></p>
@@ -280,11 +292,11 @@ a{color:var(--link)}</style>
 <h3>数秒でシェア</h3>
 <ul><li>保護者やスタッフに渡せる1ページの試合レポートPDF</li><li>CSVで名簿を読み込み・書き出し</li><li>端末を替えるときも、完全バックアップと復元で引き継ぎ</li><li>画面ミラーリングで、放送風のスコアボードをテレビに表示</li></ul>
 <h3>データはあなたのもの</h3>
-<ul><li>完全オフラインで動作：電波の届かない体育館でも記録できる</li><li>アカウント不要、登録不要、広告なし、広告トラッキングなし</li><li>すべてのデータは端末内に保存され、端末のバックアップにも含まれます</li><li>ライブ中継と共同記録は、オンの間だけスコアボードのデータ（チーム名、選手の表示名、スタッツ）をサーバーへ送信します。共有をオフにすると削除されます</li></ul>
-<h3>RALLYSTAT PRO：買い切り、サブスクなし</h3>
+<ul><li>完全オフラインで動作：電波の届かない体育館でも記録できる</li><li>Rallyクラウドにログインしなければアカウント・登録不要、広告なし、広告トラッキングなし</li><li>Rallyクラウドの同期をオンにしない限り、すべてのデータは端末内に保存され、端末のバックアップにも含まれます</li><li>ライブ中継と共同記録は、オンの間だけスコアボードのデータ（チーム名、選手の表示名、スタッツ）をサーバーへ送信します。共有をオフにすると削除されます</li></ul>
+<h3>RALLYSTAT PRO：買い切り</h3>
 <ul><li>キーボードコード入力：「11KL」のような短いコードで、ラリーの速さのまま記録（1試合は無料でお試し）</li><li>ライブ中継：保護者はコードひとつでスコアを追える。観戦はいつでも無料</li><li>共同記録：2人目のコーチが自分のスマホで記録すると、リアルタイムで統合</li><li>ライブ中継と共同記録：3試合を無料でお試し</li><li>セット別スタッツ、効率指標、グラフ</li><li>フル分析レポートPDF：セット別、効率、得点の流れ、ローテーション、透かしなし</li><li>生データログの書き出しと、AI分析用プロンプト</li><li>チーム数無制限（無料版は2チームまで）</li></ul>
 <h2>よくある質問</h2>
-<dl class="faq"><dt>RallyStatはWebアプリですか？</dt><dd>いいえ。SynIna SoftのRallyStatはApp StoreとGoogle Playで配信しているモバイルアプリです。記録はスマートフォンやタブレットでオフラインで行えます。</dd><dt>RallyStatは無料ですか？</dt><dd>はい。ダウンロードは無料で、2チームまで試合を記録できます。RallyStat Proは買い切り（米国ではUS$14.99、国により価格は異なります）で、チーム数無制限、キーボードコード入力、セット別スタッツ、効率グラフ、フル分析レポートPDFが加わります。ライブ中継と共同記録は3試合まで無料で試せます。</dd><dt>インターネットがなくても使えますか？</dt><dd>はい。記録・スタッツ・レポートはすべてオフラインで使えます。インターネットを使うのはライブ中継と共同記録だけで、オンにしている間だけです。</dd><dt>9人制バレーボールに対応していますか？</dt><dd>はい。6人制と9人制の両方に対応し、スターティングラインアップ、サービスオーダー、選手交代まで記録できます。</dd><dt>ビーチバレーにも対応していますか？</dt><dd>はい。バージョン1.3からビーチバレー（2人制）モードがあります。セットごとにペアとサーブ順を決め、合計7点ごとにコートチェンジをお知らせし、サイドアウト率・ブレイク率を記録します。ビーチのペアも1チームとして数えるため、無料でチーム・ペア合わせて2つまで使えます。</dd><dt>アカウントは必要ですか？</dt><dd>いいえ。登録も広告もありません。データは端末内に保存されます。</dd><dt>対応端末と言語は？</dt><dd>iPhone・iPad・Androidのスマホとタブレットで使え、日本語を含む11言語に対応しています。</dd></dl>
+<dl class="faq"><dt>RallyStatはWebアプリですか？</dt><dd>いいえ。SynIna SoftのRallyStatはApp StoreとGoogle Playで配信しているモバイルアプリです。記録はスマートフォンやタブレットでオフラインで行えます。</dd><dt>RallyStatは無料ですか？</dt><dd>はい。ダウンロードは無料で、2チームまで試合を記録できます。RallyStat Proは買い切り（米国ではUS$14.99、国により価格は異なります）で、チーム数無制限、キーボードコード入力、セット別スタッツ、効率グラフ、フル分析レポートPDFが加わります。ライブ中継と共同記録は3試合まで無料で試せます。</dd><dt>インターネットがなくても使えますか？</dt><dd>はい。記録・スタッツ・レポートはすべてオフラインで使えます。インターネットを使うのはライブ中継と共同記録、Rallyクラウドの同期だけで、オンにしている間だけです。</dd><dt>9人制バレーボールに対応していますか？</dt><dd>はい。6人制と9人制の両方に対応し、スターティングラインアップ、サービスオーダー、選手交代まで記録できます。</dd><dt>ビーチバレーにも対応していますか？</dt><dd>はい。バージョン1.3からビーチバレー（2人制）モードがあります。セットごとにペアとサーブ順を決め、合計7点ごとにコートチェンジをお知らせし、サイドアウト率・ブレイク率を記録します。ビーチのペアも1チームとして数えるため、無料でチーム・ペア合わせて2つまで使えます。</dd><dt>アカウントは必要ですか？</dt><dd>記録するだけなら不要です。ログインするのは、記録を3台までの端末でそろえる任意の購読「Rallyクラウド」を使うときだけです。使わなければ、データは端末内に保存されます。</dd><dt>対応端末と言語は？</dt><dd>iPhone・iPad・Androidのスマホとタブレットで使え、日本語を含む11言語に対応しています。</dd></dl>
 <p><a href="https://syninasoft.github.io/rallyboard-web/volleyball-rotation-sheets.html">無料の印刷用シート：ローテーション表・ラインナップカード・記録用紙（PDF、英語） →</a></p>
 <p>学校のバレーボール部でも、クラブでも、観客席からわが子のチームを見守るときでも。RallyStatが試合のスピードについていくから、あなたはコーチングに集中できます。</p>
 <div class="stores"><a href="https://apps.apple.com/jp/app/id6790425777">App Storeからダウンロード</a><a class="play" href="https://play.google.com/store/apps/details?id=com.syninasoft.volleyballcoach&amp;hl=ja">Google Playで手に入れよう</a></div>

@@ -13,16 +13,16 @@
   "tr": "RallyStat: voleybol istatistik ve skor takip"
  },
  "M": {
-  "en": "Volleyball stats app for coaches and parents on iPhone, iPad and Android. Keep score, rotation and player stats offline. No account, pay once.",
-  "ko": "코치·학부모를 위한 배구 기록 앱. 점수·로테이션·선수 기록을 오프라인으로. 계정 없이, 한 번 구매. iPhone·iPad·Android.",
-  "ja": "コーチと保護者のためのバレーボール記録アプリ。スコア・ローテーション・選手記録をオフラインで。アカウント不要、買い切り。iPhone・iPad・Android対応。",
-  "de": "Volleyball-Statistik-App für Trainer und Eltern auf iPhone, iPad und Android. Spielstand, Rotation und Spielerstatistik offline. Kein Konto, einmal zahlen.",
-  "fr": "Appli de stats de volley pour entraîneurs et parents sur iPhone, iPad et Android. Score, rotation et stats des joueurs hors ligne. Sans compte, achat unique.",
-  "it": "App di statistiche pallavolo per allenatori e genitori su iPhone, iPad e Android. Punteggio, rotazione e statistiche offline. Senza account, acquisto unico.",
-  "es": "App de estadísticas de voleibol para entrenadores y padres en iPhone, iPad y Android. Marcador, rotación y estadísticas sin conexión. Sin cuenta, pago único.",
-  "pt": "App de estatísticas de vôlei para técnicos e pais no iPhone, iPad e Android. Placar, rodízio e estatísticas offline. Sem conta, pagamento único.",
-  "pl": "Statystyki siatkówki dla trenerów i rodziców na iPhone, iPad i Android. Wynik, rotacja i statystyki zawodników offline. Bez konta, jednorazowy zakup.",
-  "ru": "Статистика волейбола для тренеров и родителей на iPhone, iPad и Android. Счёт, расстановка и статистика игроков офлайн. Без аккаунта, разовая покупка.",
-  "tr": "Antrenörler ve veliler için voleybol istatistik uygulaması: iPhone, iPad, Android. Skor, rotasyon ve oyuncu istatistikleri çevrimdışı. Hesap yok, tek ödeme."
+  "en": "Volleyball stats app for coaches and parents on iPhone, iPad and Android. Keep score, rotation and player stats offline. No account needed to record. Pro is a one-time purchase; cloud sync is optional.",
+  "ko": "코치·학부모를 위한 배구 기록 앱. 점수·로테이션·선수 기록을 오프라인으로. 기록에 계정 필요 없음. Pro는 한 번 구매, 클라우드 동기화는 선택. iPhone·iPad·Android.",
+  "ja": "コーチと保護者のためのバレーボール記録アプリ。スコア・ローテーション・選手記録をオフラインで。記録にアカウント不要。Proは買い切り、クラウド同期は任意。iPhone・iPad・Android対応。",
+  "de": "Volleyball-Statistik-App für Trainer und Eltern auf iPhone, iPad und Android. Spielstand, Rotation und Spielerstatistik offline. Zum Erfassen kein Konto nötig. Pro ist ein Einmalkauf, Cloud-Sync optional.",
+  "fr": "Appli de stats de volley pour entraîneurs et parents sur iPhone, iPad et Android. Score, rotation et stats des joueurs hors ligne. Sans compte pour noter un match. Pro : achat unique, synchronisation cloud facultative.",
+  "it": "App di statistiche pallavolo per allenatori e genitori su iPhone, iPad e Android. Punteggio, rotazione e statistiche offline. Per registrare non serve un account. Pro è un acquisto unico, la sincronizzazione cloud è facoltativa.",
+  "es": "App de estadísticas de voleibol para entrenadores y padres en iPhone, iPad y Android. Marcador, rotación y estadísticas sin conexión. Sin cuenta para registrar. Pro es un pago único; la sincronización en la nube es opcional.",
+  "pt": "App de estatísticas de vôlei para técnicos e pais no iPhone, iPad e Android. Placar, rodízio e estatísticas offline. Sem conta para registrar. O Pro é pagamento único; a sincronização na nuvem é opcional.",
+  "pl": "Statystyki siatkówki dla trenerów i rodziców na iPhone, iPad i Android. Wynik, rotacja i statystyki zawodników offline. Do zapisu nie trzeba konta. Pro to jednorazowy zakup, synchronizacja w chmurze jest opcjonalna.",
+  "ru": "Статистика волейбола для тренеров и родителей на iPhone, iPad и Android. Счёт, расстановка и статистика игроков офлайн. Для записи аккаунт не нужен. Pro покупается один раз, облачная синхронизация по желанию.",
+  "tr": "Antrenörler ve veliler için voleybol istatistik uygulaması: iPhone, iPad, Android. Skor, rotasyon ve oyuncu istatistikleri çevrimdışı. Kayıt için hesap gerekmez. Pro tek seferlik satın alma, bulut eşitleme isteğe bağlı."
  }
 }
